@@ -1,0 +1,17 @@
+Smoke Test Document
+
+===================
+
+Overview
+
+DocMind converts Word documents to PDF and PDF documents back to Word. This paragraph exists to verify extraction, indexing and conversion.
+
+• First bullet for the smoke test.
+
+• Second bullet for the smoke test.
+
+- Metric · Value
+
+- Pages · 1
+
+- Words · 42
